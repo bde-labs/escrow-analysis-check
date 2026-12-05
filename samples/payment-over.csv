@@ -1,0 +1,18 @@
+# starting_balance: 1000.00
+# monthly_escrow_payment: 131.00
+# borrower_current: yes
+# analysis_result: none
+# handling: none
+month,payment,disbursement,stated_balance
+Jul,131.00,500.00,631.00
+Aug,131.00,0.00,762.00
+Sep,131.00,360.00,533.00
+Oct,131.00,0.00,664.00
+Nov,131.00,0.00,795.00
+Dec,131.00,700.00,226.00
+Jan,131.00,0.00,357.00
+Feb,131.00,0.00,488.00
+Mar,131.00,0.00,619.00
+Apr,131.00,0.00,750.00
+May,131.00,0.00,881.00
+Jun,131.00,0.00,1012.00
