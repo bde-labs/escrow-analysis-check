@@ -1,0 +1,19 @@
+# starting_balance: 910.00
+# monthly_escrow_payment: 140.84
+# borrower_current: yes
+# analysis_result: shortage
+# handling: repay_monthly_12
+# amount: 130.00
+month,payment,disbursement,stated_balance
+Jul,140.84,500.00,550.84
+Aug,140.84,0.00,691.68
+Sep,140.84,360.00,472.52
+Oct,140.84,0.00,613.36
+Nov,140.84,0.00,754.20
+Dec,140.84,700.00,195.04
+Jan,140.84,0.00,335.88
+Feb,140.84,0.00,476.72
+Mar,140.84,0.00,617.56
+Apr,140.84,0.00,758.40
+May,140.84,0.00,899.24
+Jun,140.84,0.00,1040.08
